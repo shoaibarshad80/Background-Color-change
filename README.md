@@ -1,3 +1,5 @@
+![Language](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/Background-Color-change?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/Background-Color-change/main?label=last%20commit)
+
 Color Changing Boxes
 Project Description
 
@@ -22,3 +24,9 @@ HTML – for the structure of the webpage.
 CSS – for styling the boxes and page layout.
 
 JavaScript – for handling click events and changing the background dynamically.
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
